@@ -1,6 +1,6 @@
 [](#top)
 ## TOC
-* [Top](#half-of-the-text)
+* [Top](#lorem-ipsum)
 * [Middle](#half-of-the-text)
 * [Bottom](#bottom)
 
