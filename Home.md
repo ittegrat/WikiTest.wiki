@@ -1,1 +1,3 @@
-Welcome to the WikiTest wiki!
+## To do
+- [ ] Custom footer
+- [ ] Custom sidebar
