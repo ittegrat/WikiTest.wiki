@@ -1,4 +1,10 @@
 [](#top)
+## TOC
+* Top
+* [Middle](#Half-of-the-text)
+* Bottom
+
+## Lorem Ipsum
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sollicitudin, nunc a egestas cursus, ante dolor aliquam nulla, eu dignissim purus metus vitae quam. Donec vitae nisl commodo, posuere massa elementum, ultrices eros. Donec eros justo, iaculis at consectetur non, dapibus eu urna. Suspendisse potenti. Ut interdum at dui ac tempus. Duis consectetur iaculis aliquam. In id quam dui. Nam quam tortor, ullamcorper ut faucibus vitae, hendrerit nec ante. Fusce vel mi ac ex eleifend pretium sed quis elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus rutrum erat in leo laoreet, non convallis orci feugiat. Maecenas ultrices tincidunt volutpat. Phasellus porttitor elementum risus, eget semper odio mattis sed. Aliquam mauris nisi, malesuada commodo magna et, ullamcorper semper ex.
 
 Mauris et sollicitudin nisl, non congue dui. Aenean eget vestibulum libero. Ut mattis molestie nunc commodo volutpat. Proin id libero nec lorem blandit porttitor. Morbi vitae odio gravida, porttitor metus nec, lobortis justo. Nam aliquam eget sapien nec imperdiet. Aenean tellus sapien, viverra ac fermentum quis, fringilla et urna. Donec tristique convallis vehicula. Sed sodales non augue ut faucibus.
@@ -18,6 +24,8 @@ Morbi blandit feugiat mauris, vulputate mollis augue. Maecenas nec diam ut ante 
 Ut scelerisque nisl sit amet nisl rhoncus convallis. Cras luctus viverra tristique. Etiam gravida rhoncus purus. Integer varius ut libero non sollicitudin. In libero nibh, blandit sit amet porta non, luctus id ante. Donec euismod molestie nisl, quis fringilla nisi faucibus sodales. Nam et mollis magna. Morbi justo orci, dictum ut arcu condimentum, fringilla tempor justo. In hac habitasse platea dictumst. Phasellus volutpat metus nibh, vel tincidunt velit posuere ut. Mauris eu urna non neque dignissim congue. Aenean a purus orci. Sed euismod condimentum tristique. Nam aliquam ex sed turpis malesuada posuere. Suspendisse eu ante pulvinar, mattis sapien a, bibendum ligula.
 
 Ut accumsan cursus quam non mattis. Suspendisse eu lorem et dui ornare vulputate eget non dui. Morbi sollicitudin mi ex, eu tempor tellus vestibulum et. Aenean elementum elit aliquet velit feugiat, in ornare diam pharetra. Aliquam sagittis feugiat finibus. Sed luctus sapien id enim facilisis tempor. Vestibulum magna nulla, ullamcorper sit amet libero quis, iaculis aliquet velit. Ut finibus justo dui, vitae condimentum nisl dictum eu. Duis venenatis magna nec sapien feugiat, nec tristique nulla rutrum. Sed porttitor mauris a sapien sodales, eu aliquet nulla hendrerit. Ut nec consectetur dui, nec blandit sapien. Mauris condimentum dolor eget arcu venenatis ultrices. Nullam mollis lacus felis, ac ullamcorper metus viverra quis. Sed facilisis id enim a aliquet. Curabitur hendrerit est vel augue consequat, in dapibus ante euismod. Aenean congue mollis dolor ac sagittis.
+
+### Half of the text
 
 Pellentesque efficitur odio nec sagittis tempor. Morbi faucibus sem nec felis sagittis, in posuere nibh tincidunt. In elementum eu lacus vel bibendum. Fusce sit amet ante sit amet diam tincidunt dapibus. In faucibus mollis felis. Proin sollicitudin ut erat in semper. Sed sed vehicula neque. Nunc hendrerit sem non interdum blandit. Phasellus ex nunc, elementum at interdum eget, sollicitudin vitae nibh.
 
@@ -40,3 +48,4 @@ Nunc semper nisi in cursus blandit. Duis quis auctor est, a dignissim arcu. Etia
 Vestibulum rutrum ac orci nec interdum. Phasellus at orci sapien. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Proin facilisis fermentum erat in sodales. Aenean at accumsan justo. Morbi mattis massa ac augue consequat efficitur. Sed quis consequat metus. Proin porta enim eu turpis ultrices maximus. Vestibulum at erat quis quam venenatis gravida. In hendrerit nibh sed dui rhoncus, eu cursus metus gravida. Maecenas cursus nibh orci, ut scelerisque libero varius eget. Phasellus eleifend, velit vel vestibulum dignissim, nibh felis interdum ante, quis feugiat turpis lorem sed nunc.
 
 [Top](#top)
+[](#bottom)
