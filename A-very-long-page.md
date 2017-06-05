@@ -48,5 +48,5 @@ Nunc semper nisi in cursus blandit. Duis quis auctor est, a dignissim arcu. Etia
 
 Vestibulum rutrum ac orci nec interdum. Phasellus at orci sapien. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Proin facilisis fermentum erat in sodales. Aenean at accumsan justo. Morbi mattis massa ac augue consequat efficitur. Sed quis consequat metus. Proin porta enim eu turpis ultrices maximus. Vestibulum at erat quis quam venenatis gravida. In hendrerit nibh sed dui rhoncus, eu cursus metus gravida. Maecenas cursus nibh orci, ut scelerisque libero varius eget. Phasellus eleifend, velit vel vestibulum dignissim, nibh felis interdum ante, quis feugiat turpis lorem sed nunc.
 
-<sub>[[Top](#top) | [Middle](#half-of-the-text)]</sub>
 [](#bottom)
+<sub>[[Top](#top) | [Middle](#half-of-the-text)]</sub>
