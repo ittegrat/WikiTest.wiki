@@ -2,7 +2,7 @@
 ## TOC
 * [Top](#lorem-ipsum)
 * [Middle](#half-of-the-text)
-* [Bottom](#bottom)
+* [Bottom](#fondo)
 
 ## Lorem Ipsum
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sollicitudin, nunc a egestas cursus, ante dolor aliquam nulla, eu dignissim purus metus vitae quam. Donec vitae nisl commodo, posuere massa elementum, ultrices eros. Donec eros justo, iaculis at consectetur non, dapibus eu urna. Suspendisse potenti. Ut interdum at dui ac tempus. Duis consectetur iaculis aliquam. In id quam dui. Nam quam tortor, ullamcorper ut faucibus vitae, hendrerit nec ante. Fusce vel mi ac ex eleifend pretium sed quis elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus rutrum erat in leo laoreet, non convallis orci feugiat. Maecenas ultrices tincidunt volutpat. Phasellus porttitor elementum risus, eget semper odio mattis sed. Aliquam mauris nisi, malesuada commodo magna et, ullamcorper semper ex.
@@ -48,5 +48,5 @@ Nunc semper nisi in cursus blandit. Duis quis auctor est, a dignissim arcu. Etia
 
 Vestibulum rutrum ac orci nec interdum. Phasellus at orci sapien. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Proin facilisis fermentum erat in sodales. Aenean at accumsan justo. Morbi mattis massa ac augue consequat efficitur. Sed quis consequat metus. Proin porta enim eu turpis ultrices maximus. Vestibulum at erat quis quam venenatis gravida. In hendrerit nibh sed dui rhoncus, eu cursus metus gravida. Maecenas cursus nibh orci, ut scelerisque libero varius eget. Phasellus eleifend, velit vel vestibulum dignissim, nibh felis interdum ante, quis feugiat turpis lorem sed nunc.
 
-[](#bottom)
+[](#fondo)
 <sub>[[Top](#top) | [Middle](#half-of-the-text)]</sub>
