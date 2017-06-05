@@ -1,7 +1,7 @@
 [](#top)
 ## TOC
 * Top
-* [Middle](#Half-of-the-text)
+* [Middle](#half-of-the-text)
 * Bottom
 
 ## Lorem Ipsum
