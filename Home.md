@@ -1,3 +1,3 @@
 ## To do
-- [ ] Custom footer
+- [ ] Custom footer / Navigation links { Home | Top | Next | Prev }
 - [ ] Custom sidebar
