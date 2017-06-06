@@ -1,3 +1,10 @@
+First Header | Second Header
+--- | ---
+Cell 1 | Cell 2
+Column one | Column two
+
+***
+
 <table>
   <tr>
     <th></th>
@@ -22,14 +29,3 @@
     <td> ExcelMissing <br> ExcelReference <br> ExcelEmpty <br> ExcelError </td>
   </tr>
 </table>
-
-***
-
-First Header | Second Header
---- | ---
-Cell 1 | Cell 2
-Column one | Column two
-
-
-
-
